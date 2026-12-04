@@ -152,6 +152,7 @@ For local generation, training, and workflows:
 Check independent evals before trusting a maker's demo gallery:
 
 - **Artificial Analysis Image Arena** (Text-to-Image + Image Editing) — Elo-style human-preference leaderboards
+- [**Pretty Bench Mini 001**](https://prettybench.org/reports) — Human-preference Elo leaderboard for text-to-image studio portraits, based on blind comparisons from matched prompts; [aggregate results API](https://prettybench.org/api/v1/openapi.json).
 - **HEIM** (Holistic Evaluation of Image Models) — multi-dimension benchmark
 - **FID / CLIP Score / ImageReward** — automated quality & alignment metrics
 
