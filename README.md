@@ -173,6 +173,7 @@ Aggregators that expose many of the above behind one API/key:
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (GPT Image 2, Nano Banana Pro, Seedream, FLUX, Z-Image, Qwen, and more), one key, one billing — see the full [AI Image API leaderboard](https://muapi.ai/ai-image-api)
 - **[Fal](https://fal.ai)** — fast inference, broad model catalog
 - **[Replicate](https://replicate.com)** — pay-per-run, large community model catalog
+- **[MartLLM](https://martllm.com)** — unified image + video API with a quote before each call (~$0.0102 per image on flux-2-klein-9b, ~$0.051 per 5s wan-2-2-5b clip), plus an MCP server. 395 image and 614 video models, one key; no free tier
 
 Native APIs (single-vendor): OpenAI (GPT Image), Google Gemini/Vertex (Nano Banana, Imagen), Black Forest Labs (FLUX), Ideogram, Recraft.
 
