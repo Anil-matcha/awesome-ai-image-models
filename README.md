@@ -173,6 +173,7 @@ Aggregators that expose many of the above behind one API/key:
 - **[MuAPI](https://muapi.ai)** — unified API across image + video models (GPT Image 2, Nano Banana Pro, Seedream, FLUX, Z-Image, Qwen, and more), one key, one billing — see the full [AI Image API leaderboard](https://muapi.ai/ai-image-api)
 - **[Fal](https://fal.ai)** — fast inference, broad model catalog
 - **[Replicate](https://replicate.com)** — pay-per-run, large community model catalog
+- **[Makernice](https://makernice.com)** — unified pay-as-you-go REST API across 6 image models (Seedream 5.5 from $0.0176/1K, Seedream 5.0 Pro from $0.0396/1K, MiniMax H3 Image $0.0360, Qwen3 Image from $0.0237/1K) and 19 video models. One key, open JSON pricing. [Docs](https://makernice.com/docs/) · [Pricing](https://makernice.com/pricing/)
 
 Native APIs (single-vendor): OpenAI (GPT Image), Google Gemini/Vertex (Nano Banana, Imagen), Black Forest Labs (FLUX), Ideogram, Recraft.
 
